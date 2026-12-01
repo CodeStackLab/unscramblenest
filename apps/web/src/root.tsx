@@ -77,6 +77,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				)}
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<meta name="google-site-verification" content="7rcVW7QwenVshBN9M48R2RzArnuOkSyAqRirq866cxA" />
 				{isError && (
 					<>
 						<title>{is404 ? "404 — Page Not Found | UnscrambleNest" : "Error | UnscrambleNest"}</title>
