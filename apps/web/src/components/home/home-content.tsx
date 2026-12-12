@@ -75,6 +75,7 @@ export function HomeContent() {
               <Link to="/blog">Page 1</Link>
               <Link to="/blog?page=2">Page 2</Link>
               <Link to="/blog?page=3">Page 3</Link>
+              <Link to="/blog?page=4">Page 4</Link>
             </div>
           </div>
           <div className="home-directory-grid">
