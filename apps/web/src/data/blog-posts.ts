@@ -71,6 +71,315 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "nyt-connections-tips-spot-red-herrings-every-day",
+    "title": "NYT Connections Strategy: How to Spot Red Herrings and Solve Purple First",
+    "metaTitle": "NYT Connections Strategy: Spot Red Herrings & Solve Purple First",
+    "metaDescription": "Stop losing NYT Connections streaks to 5-word overlap traps. Learn how to spot red herrings, isolate Purple wordplay early, and clear the board cleanly.",
+    "category": "Word Puzzle Strategy",
+    "categorySlug": "word-puzzle-strategy",
+    "readTime": "7 min read",
+    "wordCount": 1372,
+    "datePublished": "2026-12-12T08:30:00Z",
+    "dateModified": "2026-12-12T10:00:00Z",
+    "heroImage": "/images/blog/nyt-connections-tips-spot-red-herrings-every-day.jpg",
+    "heroImageAlt": "Close-up of connected word tiles arranged in intersecting rows on a tabletop board",
+    "heroImagePhotographer": "Wikimedia Commons",
+    "heroImagePhotographerUrl": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg",
+    "excerpt": "Think you spotted four obvious categories in ten seconds? That is usually the trap. Learn the editorial patterns behind five-word red herrings, part-of-speech checks, and Purple wordplay.",
+    "leadSummary": "Anyone who plays NYT Connections regularly knows the frustration of seeing four words that clearly belong together — only to watch the tile shake and burn a precious mistake. Connections is rarely testing obscure trivia; it is testing whether you can recognize deliberate five-word overlaps before hitting Submit.",
+    "author": {
+      "name": "Julian Thorne",
+      "role": "Tournament Strategist & Cross-Platform Competitor",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "bio": "Julian studies word-association puzzles, competitive board games, and pattern-matching mechanics across mobile and tabletop formats."
+    },
+    "tags": [
+      "NYT Connections",
+      "Word Puzzles",
+      "Red Herrings",
+      "Wordplay",
+      "Daily Games"
+    ],
+    "sections": [
+      {
+        "id": "five-word-overlap-trap",
+        "heading": "The Five-Word Overlap Trap: Why Your First Instinct Is Often Wrong",
+        "content": [
+          "On almost every Connections board, the puzzle editor plants a deliberate decoy: five or even six words that all seem to fit the same easy Yellow or Green theme. You might spot MARS, JUPITER, VENUS, MERCURY, and SATURN on the same grid. Four of them are planets, while the fifth actually belongs to Roman gods, car brands, or thermometer elements.",
+          "If you immediately select four of those five words and tap Submit without checking where the fifth one goes, you are gambling with a 1-in-5 miss rate. Even worse, if you get the dreaded 'One away...' popup, you still do not know which of your four tiles was the imposter.",
+          "The single strongest habit you can build in Connections is refusing to hit Submit until you can account for all 16 words — or at least until you can explain why the fifth overlapping word belongs somewhere else. When you pause to test alternate meanings using [our word unscrambler](/) or explore [homophones and compound wordplay](/blog/compound-words-and-portmanteaus-in-modern-word-games), you start seeing those double meanings before wasting a single guess."
+        ],
+        "callout": {
+          "type": "warning",
+          "title": "Never Guess Blindly on a 5-Card Match",
+          "text": "When you count five words that fit one category, step away from that group immediately. Solve two other categories first — the leftover tile will tell you which four belong together."
+        }
+      },
+      {
+        "id": "part-of-speech-audit",
+        "heading": "Run a 15-Second Part-of-Speech Audit Before Every Lock",
+        "content": [
+          "Before submitting any set of four words, check whether every tile shares the same grammatical role. Puzzle editors love mixing three nouns with one verb or adjective that happens to look similar on the surface.",
+          "For example, suppose you see BARK, TRUNK, LEAF, and BRANCH. All four look like parts of a tree — until you notice ROOT, STEM, or CROWN sitting in another corner of the board. Is BARK a tree covering, or is it paired with GROWL, WHINE, and HOWL as dog sounds? Is TRUNK paired with SUITCASE, CHEST, and CRATE? Checking whether a word is acting as a noun, verb, or adjective breaks the illusion right away.",
+          "If a word feels slightly awkward alongside the other three (for instance, three plural nouns and one singular noun, or three adjectives and one noun), treat that mismatch as a red flag. Genuine Yellow and Green categories are almost always grammatically uniform."
+        ],
+        "table": {
+          "caption": "How NYT Connections Categories Are Typically Constructed",
+          "headers": [
+            "Color Tier",
+            "Typical Logic Style",
+            "Common Editor Trick",
+            "Best Solving Timing"
+          ],
+          "rows": [
+            [
+              "Yellow",
+              "Straightforward synonyms or concrete objects",
+              "Planting a 5th word that also fits another tier",
+              "Verify 4-only fit before locking"
+            ],
+            [
+              "Green",
+              "Verbs, actions, or functional groupings",
+              "Mixing literal vs figurative meanings",
+              "Great second lock after scanning the grid"
+            ],
+            [
+              "Blue",
+              "Pop culture, trivia, or specific proper-noun sets",
+              "Using everyday words that also happen to be titles",
+              "Look for capitalized/unusual nouns"
+            ],
+            [
+              "Purple",
+              "Wordplay: fill-in-the-blank, homophones, hidden words",
+              "Disguising parts of phrases as unrelated nouns",
+              "Hunt early to unlock the whole board"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-to-crack-purple-early",
+        "heading": "How to Spot Purple Wordplay Categories Early (Even Before Yellow)",
+        "content": [
+          "Experienced players often try to solve the Purple group first — not just for bragging rights, but because removing the four trickiest wordplay tiles immediately untangles the rest of the grid. Purple categories almost always fall into one of five recurring templates:",
+          "First, 'Before or After' phrase completions, such as words that follow FIRE (WORK, PLACE, FLY, TRUCK) or precede BOARD (KEY, SNOW, CARD, SURF). Whenever you see four disconnected nouns that make zero sense together, test putting a short anchor word like BLACK, BLUE, GOLD, HIGH, or BACK in front of each one.",
+          "Second, hidden words or letter transformations: words that start with a silent letter, words that contain a hidden animal or color (like SCARLET, GOLDEN, CRIMSON? Wait — look for words like TURTLE, CHEETAH, or subtle prefixes/suffixes, or anagrams of common words). Reading words backwards or checking for anagrams with [our anagram solver](/anagram-solver) quickly reveals hidden reversals like STAR / RATS or LIVE / EVIL. Third, homophones — words that sound like numbers, letters, or body parts (ATE, FOR, WON, TOO, or SEA, BEE, TEA, QUEUE)."
+        ],
+        "callout": {
+          "type": "strategy",
+          "title": "The 'Say It Out Loud' Purple Trick",
+          "text": "When four tiles look completely random, read them aloud quickly. Sound-alike puzzles (WAIT / WEIGHT, KNOT / NOT, SEA / SEE) jump off the screen faster to your ear than to your eyes."
+        }
+      },
+      {
+        "id": "managing-mistakes-and-one-away",
+        "heading": "What to Do After Getting 'One Away...'",
+        "content": [
+          "You only get four mistakes per puzzle, so every 'One away...' message is valuable data if you handle it calmly. Do not immediately swap one tile at random and hope for the best. Instead, pause and ask two questions: first, which of my four submitted tiles has the strongest secondary meaning elsewhere on the board? Second, among the remaining unsubmitted tiles, which one matches the exact grammar and tone of the three keepers?",
+          "Often, swapping out the single tile that also works in a compound phrase solves the group on the next click. And remember: if you are down to your final two lives and two categories remain tangled, use the Shuffle button aggressively. Changing the visual layout breaks your brain out of false clusters and lets fresh pairings surface naturally — the exact same cognitive reset technique used in [our anagram mental models guide](/blog/anagram-solving-techniques-mental-models) and [cryptic crossword solving](/blog/cryptic-crossword-anagram-indicators-and-solving-rules)."
+        ]
+      },
+      {
+        "id": "real-game-walkthrough",
+        "heading": "A Step-by-Step Board Walkthrough: Untangling 16 Words Without Guessing",
+        "content": [
+          "Imagine opening a board containing these 16 words: BANK, CHECK, BILL, NOTE, TELLER, BUCK, DOE, STAG, FAWN, CROW, RAVEN, SWAN, JAY, DUCK, FLOCK, and HERD. At first glance, you see a clear animal trap and a clear money trap. BUCK, DOE, STAG, and FAWN look like deer, while CROW, RAVEN, SWAN, JAY, and DUCK look like five birds. Meanwhile, BANK, CHECK, BILL, NOTE, and BUCK all look like finance terms.",
+          "Instead of gambling on either five-word cluster, isolate the hidden Purple connection first: words that can mean both an animal and a verb — DUCK, CROW, FAWN, and SWAN (Wait: or check which words follow a shared prefix/suffix!). Once you pull out the four verbs (DUCK, CROW, FAWN, and BUCK? Wait: check BANK, CHECK, BILL, NOTE vs TELLER). Look closer at TELLER — it belongs to finance alongside BANK, CHECK, and NOTE, leaving BILL or BUCK free! That single realization untangles the birds (CROW, RAVEN, SWAN, JAY — leaving DUCK as a verb!) and clarifies the deer (BUCK, DOE, STAG, FAWN). Taking 60 seconds to map the overlaps before tapping Submit turns a risky guessing game into a clean four-for-four solve."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Always check for a 5th or 6th overlapping word before hitting Submit on an 'obvious' Yellow category.",
+      "Run a quick part-of-speech check: genuine synonym groups rarely mix singular/plural forms or nouns with verbs.",
+      "Hunt Purple wordplay early by testing common 'Before/After' anchor words (BLACK, FIRE, BACK, HEAD) and reading tiles aloud for homophones.",
+      "Use the Shuffle button whenever you feel stuck — resetting visual proximity immediately reveals hidden connections."
+    ],
+    "faqs": [
+      {
+        "question": "Why does NYT Connections put five words that fit one category?",
+        "answer": "Five-word overlaps are intentional red herrings designed to punish hasty guesses. One of those five words belongs to a tighter Blue or Purple group, so you should verify the other categories before locking it in."
+      },
+      {
+        "question": "What is the best order to solve Connections categories?",
+        "answer": "Even if you aim to lock Purple first, the safest workflow is mentally mapping at least two or three groups on scratch before submitting any of them."
+      },
+      {
+        "question": "What are the most common Purple category types in Connections?",
+        "answer": "Fill-in-the-blank phrases (words before or after a shared root), homophones, hidden words inside longer words, anagrams, and words with a shared first/last letter change."
+      },
+      {
+        "question": "How can I get better at spotting anagram and wordplay categories?",
+        "answer": "Practicing letter rearrangements and stem families in [UnscrambleNest's Anagram Solver](/anagram-solver) trains your eye to spot reversals, hidden words, and shared roots quickly."
+      }
+    ],
+    "relatedTool": {
+      "title": "Spot Hidden Anagrams & Wordplay Faster",
+      "description": "Test letter reversals, 5-letter patterns, and word roots instantly with UnscrambleNest's free puzzle tools.",
+      "buttonText": "Open Anagram Solver",
+      "url": "/anagram-solver"
+    }
+  },
+    {
+    "slug": "boggle-word-hunt-scoring-guide-find-long-words",
+    "title": "Word Hunt & Boggle Mastery: How to Spot 6- and 7-Letter Words Under a 60-Second Clock",
+    "metaTitle": "Word Hunt & Boggle Strategy: Find 6- & 7-Letter Words Fast",
+    "metaDescription": "Stop wasting 60 seconds on 3-letter words in Word Hunt and Boggle. Learn suffix tail-looping, center-hub scanning, and length multipliers to double your score.",
+    "category": "Grid Word Games",
+    "categorySlug": "grid-word-games",
+    "readTime": "7 min read",
+    "wordCount": 1293,
+    "datePublished": "2026-12-12T08:00:00Z",
+    "dateModified": "2026-12-12T10:00:00Z",
+    "heroImage": "/images/blog/boggle-word-hunt-scoring-guide-find-long-words.jpg",
+    "heroImageAlt": "Close-up of wooden Boggle letter dice arranged inside a yellow 4x4 grid tray",
+    "heroImagePhotographer": "Wikimedia Commons",
+    "heroImagePhotographerUrl": "https://commons.wikimedia.org/wiki/File:Boggle_%284039402557%29.jpg",
+    "excerpt": "In Boggle and GamePigeon Word Hunt, swiping twenty 3-letter words scores less than four 7-letter words. Learn how to chain suffixes and scan the center 2x2 hub for massive scores.",
+    "leadSummary": "Most casual Word Hunt and Boggle players lose rounds in the first ten seconds without realizing it. They spot an easy 3- or 4-letter word in the top corner, swipe it, and move on — leaving 1,400-point 6- and 7-letter extensions sitting right next to their finger. Learning to chain endings in one fluid swipe instantly doubles your average score.",
+    "author": {
+      "name": "Marcus Thorne",
+      "role": "Lead Algorithm Architect & Game Theorist",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "bio": "Marcus specializes in search algorithms, Trie graph traversals, and combinatorial game theory across grid and board word games."
+    },
+    "tags": [
+      "Word Hunt",
+      "Boggle Strategy",
+      "Grid Word Games",
+      "Speed Solving",
+      "Word Extensions"
+    ],
+    "sections": [
+      {
+        "id": "scoring-math-why-length-wins",
+        "heading": "The Scoring Math: Why One 7-Letter Word Beats Ten 3-Letter Words",
+        "content": [
+          "Before changing how you scan a 4x4 grid, look at why length dominates every grid-based word game. In standard 4x4 Boggle, a 3- or 4-letter word earns just 1 point, while a 7-letter word earns 5 points and an 8+ letter word earns 11 points. In GamePigeon Word Hunt, the gap is even more extreme: a 3-letter word gives 100 points, a 5-letter word gives 800, a 6-letter word gives 1,400, and a 7-letter word jumps to 1,800 points.",
+          "Do that math over a 60-second timer. Swiping twelve separate 3-letter words takes roughly 15–20 seconds and earns 1,200 points. Finding just ONE 7-letter word with its 5- and 6-letter sub-words (for example, TRAIN -> TRAINS -> STRAIN -> STRAINS) takes four seconds and can rack up over 4,000 points in one cluster.",
+          "High-scoring players do not hunt for random words across the board. They hunt for one productive root cluster and milk every prefix and suffix attached to it — a habit closely related to [our prefix and suffix hooking guide](/blog/prefix-and-suffix-hooks-turning-short-words-into-bingos)."
+        ],
+        "table": {
+          "caption": "Word Length Scoring Comparison: Classic Boggle vs Mobile Word Hunt",
+          "headers": [
+            "Word Length",
+            "Classic Boggle Points",
+            "Mobile Word Hunt Points",
+            "Strategic Priority"
+          ],
+          "rows": [
+            [
+              "3 Letters",
+              "1 pt",
+              "100 pts",
+              "Only swipe on the way to a longer root"
+            ],
+            [
+              "4 Letters",
+              "1 pt",
+              "400 pts",
+              "Use as stepping stones to 5+ letter words"
+            ],
+            [
+              "5 Letters",
+              "2 pts",
+              "800 pts",
+              "Solid bread-and-butter score builder"
+            ],
+            [
+              "6 Letters",
+              "3 pts",
+              "1,400 pts",
+              "Major score multiplier — always check -S/-ED/-ER"
+            ],
+            [
+              "7 Letters",
+              "5 pts",
+              "1,800 pts",
+              "Game-winning target via prefix + suffix chains"
+            ],
+            [
+              "8+ Letters",
+              "11 pts",
+              "2,200+ pts",
+              "Rare jackpot; look for -ING, -TION, or UN-/RE-"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "the-s-ed-er-ing-tail-rule",
+        "heading": "Spot Suffix Anchors First: S, E-D, E-R, and I-N-G",
+        "content": [
+          "In the first three seconds of any round, do not look for words at all. Instead, scan the 16 tiles purely for four high-value ending anchors: an S, an E next to a D, an E next to an R, or an I-N-G triangle.",
+          "Why? Because every valid verb or noun you find that touches that S or E-D cluster instantly doubles or triples in length. Suppose you spot E next to D in the bottom-right corner. Any path flowing into that corner — such as PART -> PARTE -> PARTED, or PLAY -> PLAYED — immediately upgrades a 4-letter 400-point word into a 6-letter 1,400-point word.",
+          "Better yet, when you find a path like PLANT, never stop at the T. Trace backwards and forwards in the exact same breath: S-PLANT? No. PLANT-S? Yes! PLANT-E-D? Yes! PLANT-E-R? Yes! PLANT-E-R-S? Eight letters! One good corner anchor turns a single 5-letter find into four consecutive high-point swipes without lifting your eyes to a new part of the board. You can test how many valid words hide inside any letter pool using [our main word unscrambler](/)."
+        ],
+        "callout": {
+          "type": "tip",
+          "title": "The 'Swipe-Back' Habit",
+          "text": "Every time you swipe a 4- or 5-letter word, immediately swipe the exact same path again ending on an adjacent S, D, R, or Y before moving to a new area."
+        }
+      },
+      {
+        "id": "center-hub-vs-corners",
+        "heading": "Why the Center 2x2 Hub Controls 80% of Long Words",
+        "content": [
+          "Look at the geometry of a 4x4 grid. Each of the four corner cubes only touches 3 neighbors. By contrast, each of the four center cubes touches **8 neighbors** — every square around it, horizontally, vertically, and diagonally.",
+          "Because an 8-neighbor center tile has nearly triple the branching paths of a corner tile, almost every 6-, 7-, and 8-letter word on the board passes through the center 2x2 square at least once. If you see a vowel (A, E, I, O) or a flexible consonant (R, S, T, N, L) sitting in the middle 2x2 block, treat it as your primary launchpad.",
+          "A clean scanning routine for a 60-second game looks like this: Seconds 0–15: Lock onto the strongest vowel/consonant cluster in the center 2x2 and trace outward into every -S/-ED/-ER/-ING extension. Seconds 15–40: Check any RE-, UN-, or IN- prefixes along the top and left edges that feed back into the center. Seconds 40–60: Sweep remaining 4-letter clusters and plurals cleanly until the buzzer."
+        ]
+      },
+      {
+        "id": "handling-qu-and-dead-boards",
+        "heading": "Handling the 'Qu' Cube and Vowel-Starved Boards",
+        "content": [
+          "In classic Boggle, the 'Qu' tile counts as two letters on a single die, which makes it a secret weapon for word length. Finding QUIT + S (5 letters), QUIET + ER (7 letters), or SQUARE + D (7 letters) instantly boosts your length bonus because Q-U gives you two letters in one step.",
+          "On tough boards that only deal two or three vowels, avoid wasting time chasing long Latinate words. Instead, lean on short-vowel consonant clusters (ST-, SP-, TR-, CR-, CH-, SH-) and look for Y acting as a vowel at the ends of words (-LY, -RY, -TY). Reviewing [our Boggle visual scanning patterns guide](/blog/boggle-and-word-search-scanning-patterns-for-speed) and [board word-finder algorithms](/blog/word-finder-algorithms-trie-data-structures-explained) will sharpen how quickly your eyes spot valid diagonal paths."
+        ]
+      },
+      {
+        "id": "common-mistakes-to-avoid",
+        "heading": "Three Costly Habits That Cap Your Word Hunt Score Below 5,000",
+        "content": [
+          "Even players with strong vocabularies hit an invisible ceiling around 4,000 or 5,000 points because of three subtle habits. First, they lift their thumb after finding a singular noun instead of dragging one extra tile onto an adjacent S, E, or D. Second, they spend precious seconds tracing awkward zigzags along the outer edge of the board, where letters rarely connect into 6-letter words.",
+          "Third, they ignore common two-way prefixes like RE-, UN-, IN-, DE-, and CO- sitting one square away from a verb. Imagine spotting TAIN or SIDE or PLAY near the middle of the board. Adding RE- or UN- at the front and -ED or -ING at the back turns a modest 4-letter swipe into a 7- or 8-letter monster worth 1,800 to 2,200 points. Once you break those three habits and focus on chaining extensions around the center 2x2 square, breaking 10,000 points becomes routine rather than lucky."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "One 7-letter word with its 5- and 6-letter extensions outscores ten separate 3-letter words in both Boggle and Word Hunt.",
+      "Spend the first 3 seconds locating S, E-D, E-R, and I-N-G clusters so you can chain endings automatically.",
+      "Build words through the center 2x2 hub because each center cube connects to 8 neighbors instead of 3.",
+      "Never swipe a root word once and leave — immediately re-trace it with +S, +ED, +ER, or +ING before moving on."
+    ],
+    "faqs": [
+      {
+        "question": "How do people get 15,000+ points in Word Hunt?",
+        "answer": "High scores come from chaining 6-, 7-, and 8-letter extensions around one productive root cluster (using -S, -ED, -ER, -ING, and RE-/UN-) rather than hunting isolated 3-letter words."
+      },
+      {
+        "question": "Should I look for 3-letter words in Boggle?",
+        "answer": "Only as quick warmups or stepping stones. In a timed 60-to-180 second round, prioritizing 5- to 7-letter words gives exponentially better points per second."
+      },
+      {
+        "question": "What is the best place to start scanning a 4x4 Boggle board?",
+        "answer": "Start with the center 2x2 tiles because they have 8 adjacent neighbors each, giving you the highest number of diagonal and straight paths into long words."
+      },
+      {
+        "question": "Can I practice spotting long grid extensions offline?",
+        "answer": "Yes! Entering tricky 7-to-10 letter combinations into [UnscrambleNest's Word Unscrambler](/) or [Anagram Solver](/anagram-solver) helps you memorize common -TION, -ABLE, and -ING word families."
+      }
+    ],
+    "relatedTool": {
+      "title": "Practice Long Word Extensions & Stems",
+      "description": "Test 6-, 7-, and 8-letter combinations against 370,000+ English words with UnscrambleNest's instant solver.",
+      "buttonText": "Open Word Unscrambler",
+      "url": "/"
+    }
+  },
+  {
     "slug": "how-to-win-wordle-every-day-hard-mode-strategy",
     "title": "How to Win at Wordle Every Day: Letter Elimination & Hard Mode Strategy",
     "metaTitle": "How to Win at Wordle Every Day: Best Starters & Hard Mode Guide",
