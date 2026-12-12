@@ -58,7 +58,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
       description:
         "Find full-length English anagrams using all your letters and blank wildcard tiles. Fast dictionary search, alphabetized results, and cognitive solving tips.",
       path: "/anagram-solver",
-      image: "https://images.hostinger.com/f3a892e0-c9b1-46f1-8037-c5974a0febd0/4dec862f-673f-407e-a513-008748a1a996.png",
+      image: "/images/blog/anagram-solving-techniques-mental-models.jpg",
       jsonLd: [webAppSchema, breadcrumbSchema, faqJsonLd],
     }
   );

@@ -7,7 +7,7 @@ type SitemapEntry = {
 	lastmod?: string;
 };
 
-const STATIC_LASTMOD = "2026-11-22";
+const STATIC_LASTMOD = "2026-12-12";
 
 const STATIC_PATHS = [
 	"/",

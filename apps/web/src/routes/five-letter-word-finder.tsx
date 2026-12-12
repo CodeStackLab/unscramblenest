@@ -91,7 +91,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
       description:
         "Find five-letter English words from your letters and wildcard tiles. Explore all included dictionary matches with starting-letter and contains filters.",
       path: "/5-letter-word-finder",
-      image: "https://images.hostinger.com/f3a892e0-c9b1-46f1-8037-c5974a0febd0/4dec862f-673f-407e-a513-008748a1a996.png",
+      image: "/images/blog/anagram-solving-techniques-mental-models.jpg",
       jsonLd: [webAppSchema, breadcrumbSchema, faqJsonLd],
     }
   );

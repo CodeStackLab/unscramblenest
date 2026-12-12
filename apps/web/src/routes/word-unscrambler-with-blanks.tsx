@@ -61,7 +61,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
       description:
         "Use ? and * blank tiles to find words from partial letters. UnscrambleNest treats each blank as one unknown letter and matches every dictionary word you can spell.",
       path: "/word-unscrambler-with-blanks",
-      image: "https://images.hostinger.com/f3a892e0-c9b1-46f1-8037-c5974a0febd0/4dec862f-673f-407e-a513-008748a1a996.png",
+      image: "/images/blog/anagram-solving-techniques-mental-models.jpg",
       jsonLd: [webAppSchema, breadcrumbSchema, faqSchema],
     }
   );

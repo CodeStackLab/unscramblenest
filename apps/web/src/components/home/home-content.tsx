@@ -67,6 +67,49 @@ export function HomeContent() {
             </article>
           ))}
         </div>
+
+        <div className="home-strategy-directory" aria-label="Curated word strategy library">
+          <div className="home-directory-header">
+            <h3>Complete Word Strategy &amp; Lexicon Directory</h3>
+            <div className="home-directory-pages">
+              <Link to="/blog">Page 1</Link>
+              <Link to="/blog?page=2">Page 2</Link>
+              <Link to="/blog?page=3">Page 3</Link>
+            </div>
+          </div>
+          <div className="home-directory-grid">
+            <div>
+              <h4>Tile &amp; Rack Mastery</h4>
+              <ul>
+                <li><Link to="/blog/essential-2-letter-words-scrabble-guide">All 107 Two-Letter Words Guide</Link></li>
+                <li><Link to="/blog/q-without-u-words-complete-list-strategy">Q Words Without U Survival List</Link></li>
+                <li><Link to="/blog/high-scoring-j-q-x-z-tile-strategies">High-Scoring J, Q, X, Z Tile Plays</Link></li>
+                <li><Link to="/blog/blank-tile-equity-when-to-play-vs-when-to-hold">Blank Tile Equity &amp; Wildcard Valuation</Link></li>
+                <li><Link to="/blog/common-vowel-dumps-managing-excess-a-e-i-o-u">Managing Excess Vowel Dumps</Link></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Bingo &amp; Board Tactics</h4>
+              <ul>
+                <li><Link to="/blog/mastering-7-letter-bingos-stems-suffixes">Mastering 7-Letter Bingo Stems</Link></li>
+                <li><Link to="/blog/high-probability-8-letter-bingos-scrabble-tournament">8-Letter Bingos &amp; Extension Hooks</Link></li>
+                <li><Link to="/blog/parallel-word-play-scoring-multiple-words-one-turn">Parallel Word Play for 50+ Points</Link></li>
+                <li><Link to="/blog/scrabble-board-geography-hotspots-and-defensive-play">Board Geography &amp; Defensive Play</Link></li>
+                <li><Link to="/blog/endgame-tile-tracking-and-opponent-rack-deduction">Endgame Tile Tracking &amp; Deduction</Link></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Wordle, Solvers &amp; Tools</h4>
+              <ul>
+                <li><Link to="/anagram-solver">Anagram Solver (Exact Length)</Link></li>
+                <li><Link to="/word-unscrambler-with-blanks">Word Unscrambler With Blank Tiles</Link></li>
+                <li><Link to="/5-letter-word-finder">5-Letter Word Finder for Wordle</Link></li>
+                <li><Link to="/blog/how-wordle-algorithms-solve-puzzles-in-three-guesses">Information Theory of Wordle Starters</Link></li>
+                <li><Link to="/dictionary">Dictionary Source &amp; Licensing</Link></li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div className="home-faq">

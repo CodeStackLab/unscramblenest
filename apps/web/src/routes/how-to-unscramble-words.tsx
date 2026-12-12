@@ -76,7 +76,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
       description:
         "A step-by-step guide to unscrambling letters with UnscrambleNest — wildcard tiles, the three filters, worked examples, and the bundled dictionary’s limits.",
       path: "/how-to-unscramble-words",
-      image: "https://images.hostinger.com/f3a892e0-c9b1-46f1-8037-c5974a0febd0/4dec862f-673f-407e-a513-008748a1a996.png",
+      image: "/images/blog/anagram-solving-techniques-mental-models.jpg",
       jsonLd: [articleJsonLd, howToJsonLd, breadcrumbSchema, faqJsonLd],
     }
   );
